@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="924" viewBox="0 0 440 924">
+  <rect width="440" height="924" fill="#F1FAF6"/>
+
+  <!-- header -->
+  <text x="28" y="72" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#0C211C">Root Media</text>
+  <text x="28" y="96" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#52716a">On-device library</text>
+
+  <!-- search pill -->
+  <rect x="24" y="112" width="392" height="50" rx="25" fill="#DCEFE8"/>
+  <circle cx="50" cy="137" r="8" fill="none" stroke="#3c5a53" stroke-width="2.4"/>
+  <line x1="56" y1="143" x2="62" y2="149" stroke="#3c5a53" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="74" y="142" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#52716a">Search files &amp; media</text>
+
+  <!-- storage card -->
+  <rect x="24" y="180" width="392" height="128" rx="30" fill="#00504A"/>
+  <text x="48" y="216" font-family="DejaVu Sans, sans-serif" font-size="13" letter-spacing="0.5" fill="#9FEFDD">Internal storage</text>
+  <text x="47" y="262" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF">84.2<tspan font-size="16" font-weight="normal" fill="#9FEFDD"> GB used</tspan></text>
+  <text x="392" y="216" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9FEFDD">of 128 GB</text>
+  <rect x="48" y="278" width="344" height="12" rx="6" fill="#1f6a62"/>
+  <rect x="48" y="278" width="227" height="12" rx="6" fill="#4FE7CC"/>
+
+  <!-- section header -->
+  <text x="28" y="350" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#0C211C">Recent media</text>
+  <rect x="356" y="334" width="60" height="28" rx="14" fill="#DCEFE8"/>
+  <text x="386" y="353" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold" fill="#1c4d45">All</text>
+
+  <!-- item 1 -->
+  <rect x="24" y="368" width="392" height="64" rx="22" fill="#FFFFFF"/>
+  <circle cx="60" cy="400" r="22" fill="#BFF0E4"/>
+  <path d="M52 391 L52 409 L70 400 Z" fill="#006B5D"/>
+  <text x="96" y="396" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#0C211C">sunset_4k.mp4</text>
+  <text x="96" y="414" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#52716a">Video · 412 MB</text>
+  <text x="392" y="405" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#8aa39c">4K</text>
+
+  <!-- item 2 -->
+  <rect x="24" y="440" width="392" height="64" rx="22" fill="#FFFFFF"/>
+  <circle cx="60" cy="472" r="22" fill="#FFD9D2"/>
+  <rect x="50" y="463" width="20" height="18" rx="3" fill="none" stroke="#C0392B" stroke-width="2.4"/>
+  <line x1="50" y1="469" x2="70" y2="469" stroke="#C0392B" stroke-width="2.4"/>
+  <text x="96" y="468" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#0C211C">scrape_batch_07.zip</text>
+  <text x="96" y="486" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#52716a">Archive · 1.2 GB</text>
+
+  <!-- item 3 -->
+  <rect x="24" y="512" width="392" height="64" rx="22" fill="#FFFFFF"/>
+  <circle cx="60" cy="544" r="22" fill="#BFF0E4"/>
+  <rect x="52" y="538" width="3" height="12" rx="1.5" fill="#006B5D"/>
+  <rect x="58" y="534" width="3" height="20" rx="1.5" fill="#006B5D"/>
+  <rect x="64" y="540" width="3" height="8" rx="1.5" fill="#006B5D"/>
+  <text x="96" y="540" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#0C211C">podcast_e142.mp3</text>
+  <text x="96" y="558" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#52716a">Audio · 88 MB</text>
+
+  <!-- item 4 (root) -->
+  <rect x="24" y="584" width="392" height="64" rx="22" fill="#FFF3D6"/>
+  <circle cx="60" cy="616" r="22" fill="#FFC94D"/>
+  <text x="60" y="621" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="bold" fill="#5a4300">#</text>
+  <text x="96" y="612" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#0C211C">/system/build.prop</text>
+  <text x="96" y="630" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9a7b1f">Root · 4 KB</text>
+
+  <!-- FAB -->
+  <rect x="332" y="690" width="68" height="68" rx="22" fill="#006B5D"/>
+  <rect x="362" y="710" width="8" height="28" rx="4" fill="#FFFFFF"/>
+  <rect x="352" y="720" width="28" height="8" rx="4" fill="#FFFFFF"/>
+
+  <!-- bottom nav -->
+  <rect x="0" y="844" width="440" height="80" fill="#DCEFE8"/>
+  <rect x="28" y="862" width="56" height="32" rx="16" fill="#A8E8D8"/>
+  <path d="M46 882 l0 -10 l6 0 l2 -3 l8 0 l0 13 z" fill="#0C211C"/>
+  <text x="56" y="908" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="bold" fill="#0C211C">Files</text>
+
+  <path d="M159 870 l0 9 m-5 -4 l5 5 l5 -5 m-12 9 l14 0" fill="none" stroke="#3c5a53" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="161" y="908" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#3c5a53">Downloads</text>
+
+  <circle cx="274" cy="878" r="9" fill="none" stroke="#3c5a53" stroke-width="2.2"/>
+  <line x1="265" y1="878" x2="283" y2="878" stroke="#3c5a53" stroke-width="2.2"/>
+  <line x1="274" y1="869" x2="274" y2="887" stroke="#3c5a53" stroke-width="2.2"/>
+  <text x="274" y="908" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#3c5a53">Scraper</text>
+
+  <line x1="375" y1="872" x2="395" y2="872" stroke="#3c5a53" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="375" y1="880" x2="395" y2="880" stroke="#3c5a53" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="375" y1="888" x2="395" y2="888" stroke="#3c5a53" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="382" cy="872" r="3" fill="#DCEFE8" stroke="#3c5a53" stroke-width="2.2"/>
+  <circle cx="389" cy="888" r="3" fill="#DCEFE8" stroke="#3c5a53" stroke-width="2.2"/>
+  <text x="385" y="908" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#3c5a53">Settings</text>
+</svg>

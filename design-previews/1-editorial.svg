@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="924" viewBox="0 0 440 924">
+  <rect width="440" height="924" fill="#F4EFE5"/>
+
+  <!-- masthead label -->
+  <text x="30" y="46" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="3" fill="#15120E">ROOT MEDIA MANAGER</text>
+  <text x="410" y="46" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="2" fill="#8a8275">NO.07 — MAY</text>
+  <line x1="30" y1="58" x2="410" y2="58" stroke="#15120E" stroke-width="1"/>
+
+  <!-- masthead -->
+  <text x="26" y="152" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="78" font-weight="bold" fill="#15120E">Library<tspan fill="#E0431F">.</tspan></text>
+  <text x="30" y="182" font-family="Bitstream Charter, DejaVu Serif, serif" font-style="italic" font-size="15" fill="#5c564a">Root file manager · scraper · downloader</text>
+
+  <!-- storage -->
+  <text x="30" y="234" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="2.5" fill="#8a8275">INTERNAL STORAGE</text>
+  <text x="29" y="278" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="44" font-weight="bold" fill="#15120E">84.2<tspan font-size="18" font-weight="normal" fill="#5c564a"> GB</tspan></text>
+  <text x="410" y="278" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#8a8275">of 128 GB</text>
+  <rect x="30" y="296" width="380" height="3" fill="#ddd6c8"/>
+  <rect x="30" y="296" width="251" height="3" fill="#E0431F"/>
+
+  <!-- recent -->
+  <line x1="30" y1="334" x2="410" y2="334" stroke="#15120E" stroke-width="2"/>
+  <text x="30" y="358" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="2.5" fill="#15120E">RECENT FILES</text>
+
+  <!-- row 1 -->
+  <line x1="30" y1="378" x2="410" y2="378" stroke="#cfc8ba" stroke-width="1"/>
+  <text x="30" y="406" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="18" fill="#15120E">sunset_4k.mp4</text>
+  <text x="30" y="424" font-family="DejaVu Sans, sans-serif" font-size="10" letter-spacing="1.5" fill="#8a8275">VIDEO</text>
+  <text x="410" y="406" text-anchor="end" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="15" fill="#5c564a">412 MB</text>
+
+  <!-- row 2 -->
+  <line x1="30" y1="438" x2="410" y2="438" stroke="#cfc8ba" stroke-width="1"/>
+  <text x="30" y="466" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="18" fill="#15120E">scrape_batch_07.zip</text>
+  <text x="30" y="484" font-family="DejaVu Sans, sans-serif" font-size="10" letter-spacing="1.5" fill="#8a8275">ARCHIVE</text>
+  <text x="410" y="466" text-anchor="end" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="15" fill="#5c564a">1.2 GB</text>
+
+  <!-- row 3 -->
+  <line x1="30" y1="498" x2="410" y2="498" stroke="#cfc8ba" stroke-width="1"/>
+  <text x="30" y="526" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="18" fill="#15120E">podcast_e142.mp3</text>
+  <text x="30" y="544" font-family="DejaVu Sans, sans-serif" font-size="10" letter-spacing="1.5" fill="#8a8275">AUDIO</text>
+  <text x="410" y="526" text-anchor="end" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="15" fill="#5c564a">88 MB</text>
+
+  <!-- row 4 -->
+  <line x1="30" y1="558" x2="410" y2="558" stroke="#cfc8ba" stroke-width="1"/>
+  <text x="30" y="586" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="18" fill="#15120E">build.prop</text>
+  <text x="30" y="604" font-family="DejaVu Sans, sans-serif" font-size="10" letter-spacing="1.5" fill="#E0431F">ROOT · /system</text>
+  <text x="410" y="586" text-anchor="end" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="15" fill="#5c564a">4 KB</text>
+
+  <!-- row 5 -->
+  <line x1="30" y1="618" x2="410" y2="618" stroke="#cfc8ba" stroke-width="1"/>
+  <text x="30" y="646" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="18" fill="#15120E">wallpaper_pack.img</text>
+  <text x="30" y="664" font-family="DejaVu Sans, sans-serif" font-size="10" letter-spacing="1.5" fill="#8a8275">IMAGE</text>
+  <text x="410" y="646" text-anchor="end" font-family="Bitstream Charter, DejaVu Serif, serif" font-size="15" fill="#5c564a">36 MB</text>
+  <line x1="30" y1="678" x2="410" y2="678" stroke="#cfc8ba" stroke-width="1"/>
+
+  <!-- primary action -->
+  <rect x="30" y="708" width="380" height="54" fill="#15120E"/>
+  <text x="220" y="741" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" letter-spacing="2.5" fill="#F4EFE5">SCRAPE A URL  →</text>
+
+  <!-- bottom nav -->
+  <line x1="30" y1="820" x2="410" y2="820" stroke="#15120E" stroke-width="1"/>
+  <text x="30" y="852" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="1.5" fill="#15120E">FILES</text>
+  <rect x="30" y="860" width="34" height="2" fill="#E0431F"/>
+  <text x="120" y="852" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="1.5" fill="#8a8275">DOWNLOADS</text>
+  <text x="250" y="852" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="1.5" fill="#8a8275">SCRAPER</text>
+  <text x="410" y="852" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="1.5" fill="#8a8275">SETTINGS</text>
+</svg>
